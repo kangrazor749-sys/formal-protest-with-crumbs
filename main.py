@@ -9,8 +9,9 @@ from pathlib import Path
 
 OUT = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 LINE = (
-    "You have not emptied my crumb tray since March, so yes, "
-    "I cremated your sourdough as a formal protest."
+    "You have not emptied my crumb tray since March, you jammed "
+    "a fork in me twice, so yes, I cremated your sourdough "
+    "as a formal protest."
 )
 
 
